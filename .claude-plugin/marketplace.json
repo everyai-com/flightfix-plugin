@@ -1,0 +1,14 @@
+{
+  "name": "flightfix",
+  "description": "FlightFix: EU/UK flight delay payouts.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "flightfix",
+      "source": "./",
+      "description": "EU/UK flight delay payouts: check compensation, compensation table, disruption rights, claim timeline, generate claim letter."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "flightfix",
+  "version": "1.0.0",
+  "description": "EU/UK flight delay payouts: check compensation, compensation table, disruption rights, claim timeline, generate claim letter.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://flight-fix.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/flightfix-plugin",
+  "license": "MIT",
+  "keywords": [
+    "check",
+    "claim",
+    "compensation",
+    "disruption",
+    "generate",
+    "letter",
+    "rights",
+    "table",
+    "timeline",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "FlightFix",
+  "documentationUrl": "https://flight-fix.magicteams.ai/",
+  "supportUrl": "https://flight-fix.magicteams.ai/support",
+  "privacyPolicyUrl": "https://flight-fix.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://flight-fix.magicteams.ai/terms"
+}
