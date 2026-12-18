@@ -1,6 +1,6 @@
 {
   "name": "flightfix",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "EU/UK flight delay payouts: check compensation, compensation table, disruption rights, claim timeline, generate claim letter.",
   "author": {
     "name": "Magicteams AI"
